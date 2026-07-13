@@ -1,0 +1,12 @@
+package com.example.scurity.exception;
+
+public class EntityNotFoundException extends RuntimeException {
+
+    public EntityNotFoundException(String entityName, Long id) {
+        super(entityName + " no encontrado con id: " + id);
+    }
+
+    public EntityNotFoundException(String entityName, String identifier) {
+        super(entityName + " no encontrado: " + identifier);
+    }
+}
